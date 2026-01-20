@@ -1,5 +1,15 @@
 # EMBODIED ENERGY CALCULATIONS
-<img width="1919" height="525" alt="Screenshot 2026-01-19 235028" src="https://github.com/user-attachments/assets/409d044e-66fa-49db-98a8-01818fef88eb" />
+| Consumables      | Quantity | Length (m) | Width (m) | Thickness (m) | Volume (m³) | Radius (m) | Total Embodied Energy (MJ) | Reduction if Alternate Used (%) | Alternate Material | Unit Embodied Energy (MJ/m³) |
+|------------------|----------|------------|-----------|---------------|-------------|------------|----------------------------|----------------------------------|--------------------|-------------------------------|
+| Acrylic Sheet    | 2        | 0.15       | 0.059     | 0.004         | 0.0000708   | —          | 9.19                       | 71%                              | Glass              | 129800                        |
+| Sheave           | 2        | —          | —         | —             | 0.000077    | 0.35       | 5.84                       | 97.60%                           | Wood               | 76000                         |
+| Foam Board 1     | 1        | 0.07       | 0.05      | 0.008         | 0.0046      | —          | 14.40                      | 52%                              | Cardboard          | 3150                          |
+| Foam Board 2     | 1        | 0.07       | 0.05      | 0.008         | 0.00342     | —          | 10.80                      | 52%                              | Cardboard          | 3150                          |
+| Pulley Belt      | 1        | 0.7        | —         | 0.003         | 0.000042    | —          | 3.91                       | 95%                              | Cotton Rope        | 93500                         |
+| Nut and Bolt     | 20       | 0.0025     | 0.003     | 0.004         | 0.00006     | 0.002      | 11.78                      | 99%                              | Bamboo Pegs        | 196250                        |
+| Pulleys          | 4        | —          | —         | —             | —           | 0.02       | 3.84                       | 97%                              | Wooden Pulley      | 76000                         |
+| L Clamps         | 8        | 0.02       | —         | 0.001         | 0.00101     | —          | 198.25                     | 99%                              | Wood               | 196250                        |
+
 
 ## Justification for the Materials Used
 1. Acrylic
